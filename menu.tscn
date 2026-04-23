@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://cuxa1ye7rs460"]
+
+[ext_resource type="FontFile" uid="uid://cn2kpreg8gf80" path="res://fonts/Techno Wave Five.ttf" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://cxfeuq6ef2y84" path="res://menu.gd" id="2_ouk20"]
+[ext_resource type="AudioStream" uid="uid://cq7vdduxko1ki" path="res://Audio/Rebirth.mp3" id="3_mae5d"]
+
+[sub_resource type="Theme" id="Theme_vsb4k"]
+
+[sub_resource type="FontVariation" id="FontVariation_ouk20"]
+base_font = ExtResource("1_lti8b")
+
+[sub_resource type="FontFile" id="FontFile_lti8b"]
+resource_local_to_scene = true
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[node name="menu" type="Control" unique_id=1316034010]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ouk20")
+metadata/_edit_use_anchors_ = true
+
+[node name="fading pixles" type="Label" parent="." unique_id=44320458]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -121.0
+offset_top = -57.0
+offset_right = 120.0
+offset_bottom = 408.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_vsb4k")
+theme_override_fonts/font = SubResource("FontVariation_ouk20")
+theme_override_font_sizes/font_size = 37
+text = "Fading Pixels
+
+
+
+
+
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="START" type="Button" parent="." unique_id=880270003]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.545
+anchor_right = 0.5
+anchor_bottom = 0.545
+offset_left = -39.0
+offset_top = 0.83999634
+offset_right = 41.0
+offset_bottom = 40.839996
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "START
+"
+
+[node name="OPTIONS" type="Button" parent="." unique_id=234331826]
+layout_mode = 0
+offset_left = 537.0
+offset_top = 404.0
+offset_right = 617.0
+offset_bottom = 444.0
+text = "OPTIONS
+"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=249543998]
+stream = ExtResource("3_mae5d")
+volume_db = -12.5
+autoplay = true
+parameters/looping = true
+
+[node name="QUIT" type="Button" parent="." unique_id=1699921805]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.082
+anchor_top = 0.164
+anchor_right = 0.125
+anchor_bottom = 0.34
+offset_left = 442.536
+offset_top = 347.728
+offset_right = 473.0
+offset_bottom = 273.68
+theme_override_fonts/font = SubResource("FontFile_lti8b")
+text = "QUIT
+"
